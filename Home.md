@@ -9,3 +9,5 @@ The workflow entails the following components:
 6. Create Overlays (MATLAB 2017b)
 7. Quantitation (MATLAB 2015a)
 8. Histograms (MATLAB 2017b)  
+
+![](https://github.com/UK-Digital-Heart-Project/MRI-VQ-mapping/blob/master/wiki_images/GUI.png)
