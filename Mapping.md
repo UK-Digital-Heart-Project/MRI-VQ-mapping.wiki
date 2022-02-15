@@ -1,0 +1,13 @@
+4. Mapping: ROI placement: Perfusion-GUIDE-Project-Hybrid (2015a)
+--> Load desired study by clicking 'Open Cine-Stack'
+--> Set ROI in MPA and create ideal curve. Keep AIF mean normalisation; don't switch to AIF peak
+--> 
+--> When satisfied, click 'CREATE MAPS'
+--> Agree to 5.0 mapping threshold
+--> Decline interpolation
+--> OUTPUTS: (located within the results>perfusion>Hybrid-Mapping folder)
+   --> HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001 folder 
+	-->MTT, PBF, PBV, TTP, unfiltered-MTT, and unfiltered-PBV folders. These are... These will be read in by histograms?
+	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.mat. This is the matlab-based quantitative map that will be read in by future investigations
+	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.xlsx. This is an excel doc numerically describing the parameters chosen
+	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001-MPA-ROI.png. This is an image of the spatial location of the MPA on/at the chosen slice/epoch. 
