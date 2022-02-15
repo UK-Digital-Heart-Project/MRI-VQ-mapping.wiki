@@ -1,4 +1,4 @@
-Welcome to the MRI-VQ-mapping wiki!
+# Welcome to the MRI-VQ-mapping wiki!
 
 The workflow entails the following components:
 1. Data pickling (MATLAB 2017b)
