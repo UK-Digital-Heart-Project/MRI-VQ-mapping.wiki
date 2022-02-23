@@ -6,3 +6,5 @@ Images transferred from Tigris as a DICOM folder (e.g., HH0XX_OECTEPH_[Acquisiti
 3. Click ‘open’
 Pickling will begin automatically and the .mat file will be written to the Results section in 
 results>Perfusion>Mapping
+
+
