@@ -191,6 +191,7 @@ Results>Perfusion>Segmentation>Quantitation>.xlsx file
 Create Overlays (2017b) -->OUTPUT: (located within the results>perfusion>Segmentation>Movies) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_Overlay_001'. You need to manually add an either _PBV, _PBF, MTT, or _TTP to the title for each respective video created
 
 # 7. Quantitation (MATLAB 2015a)
+Quantitation (2015a) --> Load up, Hit 'Quantify' -->OUTPUT: (results\Perfusion\Segmentation\Quantitation) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_QUANTIFICATION_001'
 
 # 8. Histograms (MATLAB 2017b)  
 Histograms (2017b) --> --> Histogram Montage ()
