@@ -14,7 +14,21 @@ The workflow entails the following components:
 
 ![](https://github.com/UK-Digital-Heart-Project/MRI-VQ-mapping/blob/master/wiki_images/GUI.png)
 
-# 3. Co-Registration (2017b). 
+
+# 1. Data pickling (MATLAB 2017b) 
+
+1. Run pft_CreateDataPickles.exe
+Images transferred from Tigris as a DICOM folder (e.g., HH0XX_OECTEPH_[AcquisitionDate]_AERA) are stored in the Perfusion DICOMs folder. These need to be collated into a .mat file (e.g., 'HH0XX_TWIST.mat'). 
+
+2. Select the folder (case) you wish to ‘pickle’
+
+3. Click ‘open’
+Pickling will begin automatically and the .mat file will be written to the Results section in 
+results>Perfusion>Mapping
+
+
+
+# 3. Co-Registration ( MATLAB R2017b)
 Run pft_MultiModalCoregisterOnePickleFileInteractively.m. 
 --> INPUT: Choose the desired 'HH0XX_TWIST.mat' file
 --> Designate the LUF selected from above. 
