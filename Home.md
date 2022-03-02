@@ -63,3 +63,9 @@ for the non-co-registered perfusion map for this patient. This can either be fou
 ROI tab of the excel spreadsheet saved automatically for each patient after the map is 
 created, or you can check the separate excel spreadsheet you made with processing and 
 post-processing notes 
+
+# 4. Mapping (MATLAB 2015a)
+# 5. Segmentation (MATLAB 2020a)
+# 6. Create Overlays (MATLAB 2017b)
+# 7. Quantitation (MATLAB 2015a)
+# 8. Histograms (MATLAB 2017b)  
