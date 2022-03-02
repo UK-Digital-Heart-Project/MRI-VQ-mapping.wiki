@@ -2,7 +2,7 @@
 
 MRI-VQ-mapping can be used to produce quantitative parametric maps of lung perfusion. 
 
-The workflow entails the following components, which have their own interactive sections within 'Analysis':
+The workflow entails the following components, each with its own interactive section within 'Analysis':
 1. Data pickling (MATLAB 2017b)
 2. Last-usable frame choice (MATLAB 2015a)
 3. Co-registration (MATLAB 2017b)
