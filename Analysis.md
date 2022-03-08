@@ -7,7 +7,7 @@ Data 'Pickling' is a process of combining various images within a folder (e.g., 
 
 # 2. Last-Usable Frame Selection (MATLAB 2015a)
 
-A Last-Usable Frame (LUF) - the final frame that a patient has successfully held his/her breath - must be selected for each case as a data preparation and optimization step; data acquired after the breath-hold has failed must be excluded. This following describes how to determine the Last Usable Frame setting. 
+A Last-Usable Frame (LUF) - the final frame that a patient has successfully held his/her breath - must be selected for each case as a data preparation and optimization step. This step is to ensure that data acquired after the breath-hold has failed is excluded from analysis. The following describes how to determine the Last Usable Frame setting. 
 
 1. Run pft_DceMriPerfusionGui.m within Perfusion-GUIDE-Project-Hybrid to visualize the case. 
 2. Select the desired 'HH0XX_TWIST.mat' file by clicking 'Open Cine-Stack'. Scroll to the .mat file of the desired patient. 
@@ -15,33 +15,30 @@ A Last-Usable Frame (LUF) - the final frame that a patient has successfully held
 4. N.B. Other than noting down the LUF, nothing is created in this step. This stage is merely determining an LUF for subsequent file production.  
 
 ![image](https://user-images.githubusercontent.com/61734826/157296763-6e7fac8c-81b3-4f7b-8fbb-0c242a84fe81.png)
-Figure 1. While sliding through four epochs, note how the breathing fails on the epoch of the right-most image. The previous epoch (centre right) would therefore be selected as the LUF. 
+
+Figure 1. While sliding through four consecutive epochs, note how the breathing fails on the epoch of the right-most image. The previous epoch (centre right) would therefore be selected as the LUF. 
 
 # 3. Co-Registration (MATLAB R2017b)
-Run pft_MultiModalCoregisterOnePickleFileInteractively.m. 
---> INPUT: Choose the desired 'HH0XX_TWIST.mat' file
---> Designate the LUF selected from above. 
---> Let the program run (three 'pyramids'-worth of loading for each epoch). 
---> OUTPUT: 'HH0XX_TWIST-MM-Spline-Coregistered' within the Perfusion DICOM folder  
-
 
 There are two Co-Registration GUIs, the Co-Registration GUI and the Co-Registration Review 
-GUI 
+GUI. The Co-Registration GUI is an operation that both excludes the frames following the LUF and co-registers the remaining frames to one another, thereby mitigating cardiac and respiratory motion artefacts. The Review GUI visualizes the operations performed by the Operational GUI.    
+
+Co-registration (Operation) GUI
+1. Run pft_MultiModalCoregisterOnePickleFileInteractively.m. 
+2. Choose the desired 'HH0XX_TWIST.mat' file
+3. Click 'Open'
+4. Designate the LUF determined from Stage 2.  
+5. Once the program has completed, a .mat file entitled 'HH0XX_TWIST-MM-Spline-Coregistered' will appear in the Perfusion DICOM folder  
+
+
 Co-Registration Review GUI 
-1. Use the .exe shortcut on the desktop (pft_PerfusionCoregistrationReview.exe – Shortcut) 
-2. Select desired .mat file 
+1. Run pft_PerfusionCoregistrationReview.exe  
+2. Select the desired .mat file 
 3. Click ‘Open’
-4
-Co-Registration (Operation) GUI
-1. Use the .exe shortcut on desktop (pft_MultiModalCoregisterOnePickleFileInteractively.exe –
-Shortcut)
-2. Select desired .mat file 
-3. Click ‘Open’
-4. Last usable frame selection: simply type in what the last usable frame was that you selected 
-for the non-co-registered perfusion map for this patient. This can either be found in the MPA 
-ROI tab of the excel spreadsheet saved automatically for each patient after the map is 
-created, or you can check the separate excel spreadsheet you made with processing and 
-post-processing notes 
+
+![image](https://user-images.githubusercontent.com/61734826/157302629-c03c9e6a-3a9d-4505-87c8-554b14ad79c5.png)
+
+Figure 2. Overlaid original slice at two different epochs displays inter-epoch motion (left), co-registered slice at two different epochs displays reduced inter-epoch motion (centre), and original versus co-registered slice at the same epoch demonstrate the difference (right). 
 
 # 4. Mapping (MATLAB 2015a)
 
