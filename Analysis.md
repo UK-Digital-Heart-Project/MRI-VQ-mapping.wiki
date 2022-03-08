@@ -14,12 +14,11 @@ A Last-Usable Frame (LUF) - the final frame that a patient has successfully held
 
 1. Run pft_DceMriPerfusionGui.m within Perfusion-GUIDE-Project-Hybrid to visualize the case. 
 2. Select the desired 'HH0XX_TWIST.mat' file by clicking 'Open Cine-Stack'. Scroll to the .mat file of the desired patient. 
-3. Determining the Last Usable Frame: Go to ~Slice 96 to visualize the whole lung. Start at Epoch 1 and scroll through the epochs until the lung bases clearly and suddenly drop. That epoch is therefore the first epoch that should be excluded. Thus, the previous epoch is the “Last Usable Frame.” Note this epoch down for the co-registration step.
-
-![image](https://user-images.githubusercontent.com/61734826/157296763-6e7fac8c-81b3-4f7b-8fbb-0c242a84fe81.png)
+3. Determining the Last Usable Frame: Go to ~Slice 96 to visualize the whole lung. Start at Epoch 1 and scroll through the epochs until the lung bases clearly and suddenly drop. That epoch is therefore the first epoch that should be excluded. Thus, the previous epoch is the “Last Usable Frame.” Note this epoch down for the co-registration step. (See Figure 1.)
 4. N.B. Other than noting down the LUF, nothing is created in this step. This stage is merely determining an LUF for subsequent file production.  
 
 ![image](https://user-images.githubusercontent.com/61734826/157296763-6e7fac8c-81b3-4f7b-8fbb-0c242a84fe81.png)
+Figure 1. While sliding through four epochs, note how the breathing fails on the epoch of the right-most image. The previous epoch (centre right) would therefore be selected as the LUF. 
 
 # 3. Co-Registration (MATLAB R2017b)
 Run pft_MultiModalCoregisterOnePickleFileInteractively.m. 
