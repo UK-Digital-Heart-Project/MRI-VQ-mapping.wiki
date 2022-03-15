@@ -108,16 +108,14 @@ Scale Segmentation GUI
 --> First have to make an ROI folder for the ROIs to go into. Do this by (see veb_Explanation of GUIs - update it's now a right click to add waypoint)
 
 -------------
-!Segmentation and Quantitation GUI
-1. Use the .exe shortcut on the desktop (pft_DceMriPerfusionSegmentationQuantitation.exe –
-Shortcut)
+Segmentation and Quantitation GUI (2020a)
+1. Run pft_DceMriPerfusionSegmentationQuantitation.exe 
 2. Click ‘Import Maps’
 3. Import desired .mat file 
 4. Click ‘Segment’ to create a folder of ROIs for the patient
 
-!Grey Scale Segmentation GUI 
-1. Use the .exe shortcut on the desktop (pft_DceMriPerfusionSegmentGrayscale.exe –
-Shortcut)
+Grey Scale Segmentation GUI (2020a)
+1. Run pft_DceMriPerfusionSegmentGrayscale.exe 
 2. Click ‘Import/Review’
 3. Click ‘Open Cine-Stack’
 4. Import desired .mat file. N.B. This is a selection of the original DICOMs, NOT a perfusion 
