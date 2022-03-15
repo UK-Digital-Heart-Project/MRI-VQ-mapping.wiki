@@ -80,6 +80,7 @@ Figure 4. 1/2 Dirac Delta Function. The blue line here exemplifies a one-half Di
 from https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html.
 
 ![image](https://user-images.githubusercontent.com/61734826/158439439-b4c76982-f7f4-4c24-96b5-35c2e8b795f2.png)
+
 Figure 5. Signal Time courses for Residue functions. In this instance, the deconvolution via Regularization (Left) produces a delta function closer to 'ideal' than that of Truncated Singular Value Decomposition (Right) for this specific Residue Function. 
 
 7. Down-sampling is an optional step, which merges the pixels by either 2, 4, or 8 and reduces processing time (2x Down-sampling is processes 5.6x faster, on average). Ideally, do not surpass the x4 Downsampling option. N.B. any .mat or .exe file ending in _001 is indicative of Down-sampling to x1 (therefore is sometimes also referred to as Dsx1 or No Ds), while those ending in _002 are indicative of Down-sampling to x2 (also referred to as 
@@ -98,13 +99,15 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.mat. This is the matlab-based quantitative map that will be read in by future investigations
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.xlsx. This is an excel doc numerically describing the parameters chosen
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001-MPA-ROI.png. This is an image of the spatial location of the MPA on/at the chosen slice/epoch. 
+
 # 5. Segmentation (MATLAB 2020a)
+There are two Segmentation GUIs, the Segmentation and Quantitation GUI and the Grey 
+Scale Segmentation GUI 
+
 5. Segmentation [Segmentation and Quantitation] (2020a)
 --> First have to make an ROI folder for the ROIs to go into. Do this by (see veb_Explanation of GUIs - update it's now a right click to add waypoint)
 
 -------------
-There are two Segmentation GUIs, the Segmentation and Quantitation GUI and the Grey 
-Scale Segmentation GUI 
 !Segmentation and Quantitation GUI
 1. Use the .exe shortcut on the desktop (pft_DceMriPerfusionSegmentationQuantitation.exe –
 Shortcut)
