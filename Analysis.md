@@ -46,18 +46,19 @@ Mapping: ROI placement: Perfusion-GUIDE-Project-Hybrid (2015a)
 1. Run pft_DceMriPerfusionGui.exe
 2. Load the desired study by clicking 'Open Cine-Stack.' Scroll to the .mat file of the desired patient. 
 3. Choose a Region Of Interest (ROI) within the Main Pulmonary Artery (MPA):
-a. Navigate towards ~Epoch 2 and ~Slice 7. This should visualize the heart in full, with contrast.
-b. Navigate forwards through the slices until a circle of contrast appears that has 
+3a. Navigate towards ~Epoch 2 and ~Slice 7. This should visualize the heart in full, with contrast.
+3b. Navigate forwards through the slices until a circle of contrast appears that has 
 split off to the right of the heart. Scroll back and forth one or two epochs to 
 confirm accuracy; the 'whiter' the circle the better. 
-c. After locating the slice with the most 'ideal' circle (see Figure 3) -- typically between 
+3c. After locating the slice with the most 'ideal' circle (see Figure 3) -- typically between 
 slices 25 - 45 and epochs 4 - 6 -- click Create MPA ROI. 
-d. Place the blue circle produced inside the white circle. Change the blue circle’s size by 
+3d. Place the blue circle produced inside the white circle. Change the blue circle’s size by 
 dragging the arrows if necessary. 
-e. Double click inside the blue circle to select and save the MPA ROI. 
+3e. Double click inside the blue circle to select and save the MPA ROI. 
 
 
 ![image](https://user-images.githubusercontent.com/61734826/158437486-22cb1e83-c6cd-4780-802d-dfbdafa791a6.png)
+
 Figure 3. Selecting the MPA ROI. Note that the MPA is typically capable of being visualized as a circle (left and centre), however, this is not always possible (right). The ROI should be placed at the slice in which the contrast-enhanced MPA is the most circular, demonstrating horizontal symmetry.
 
 5. Choose a deconvolution pixel for the Signal-Time Course:
@@ -74,14 +75,14 @@ iii. Alter the Filtering slider. Ideally, do not surpass 1.0.
 iv. Sometimes, the best way to achieve this is to return to Step 5 and selecting a different pixel within the MPA ROI. 
 
 ![image](https://user-images.githubusercontent.com/61734826/158439328-5fca3103-618d-4923-8cc6-c54f01f48cec.png)
+
 Figure 4. 1/2 Dirac Delta Function. The blue line here exemplifies a one-half Dirac Delta Function. [Adapted 
 from https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html.
 
 ![image](https://user-images.githubusercontent.com/61734826/158439439-b4c76982-f7f4-4c24-96b5-35c2e8b795f2.png)
 Figure 5. Signal Time courses for Residue functions. In this instance, the deconvolution via Regularization (Left) produces a delta function closer to 'ideal' than that of Truncated Singular Value Decomposition (Right) for this specific Residue Function. 
 
-7. Down-sampling:
-a. Down-sampling is an optional step, which merges the pixels by either 2, 4, or 8 and reduces processing time (2x Down-sampling is processes 5.6x faster, on average). Ideally, do not surpass the x4 Downsampling option. N.B. any .mat or .exe file ending in _001 is indicative of Down-sampling to x1 (therefore is sometimes also referred to as Dsx1 or No Ds), while those ending in _002 are indicative of Down-sampling to x2 (also referred to as 
+7. Down-sampling is an optional step, which merges the pixels by either 2, 4, or 8 and reduces processing time (2x Down-sampling is processes 5.6x faster, on average). Ideally, do not surpass the x4 Downsampling option. N.B. any .mat or .exe file ending in _001 is indicative of Down-sampling to x1 (therefore is sometimes also referred to as Dsx1 or No Ds), while those ending in _002 are indicative of Down-sampling to x2 (also referred to as 
 Dsx2). 
 8. Map Creation: 
 a. Keep AIF mean normalisation; do not switch to AIF peak
