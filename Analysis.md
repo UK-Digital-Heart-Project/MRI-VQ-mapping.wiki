@@ -95,8 +95,8 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 -----
 --> OUTPUTS: (located within the results>perfusion>Hybrid-Mapping folder)
    --> HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001 folder 
-	-->MTT, PBF, PBV, TTP, unfiltered-MTT, and unfiltered-PBV folders. These are... These will be read in by histograms?
-	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.mat. This is the matlab-based quantitative map that will be read in by future investigations
+	-->MTT, PBF, PBV, TTP, unfiltered-MTT, and unfiltered-PBV folders. These will be read in by histograms?
+	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.mat. This is the Matlab-based quantitative map that will be read in by future investigations
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.xlsx. This is an excel doc numerically describing the parameters chosen
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001-MPA-ROI.png. This is an image of the spatial location of the MPA on/at the chosen slice/epoch. 
 
@@ -123,15 +123,14 @@ Grey Scale Segmentation GUI (2020a)
 1. Run pft_DceMriPerfusionSegmentGrayscale.exe 
 2. Click ‘Import/Review’
 3. Click ‘Open Cine-Stack’
-4. Import desired .mat file. N.B. This is a selection of the original DICOMs, NOT a perfusion map.
+4. Import the desired .mat file. N.B. This is a selection of the original DICOMs, not a perfusion map.
 5. Click ‘Select ROI Folder’
-6. Choose the folder just created above in Step 4 of the ‘Segmentation and Quantitation GUI’ explanation 
+6. Choose the folder created in Step 4 of the ‘Segmentation and Quantitation GUI’ explanation 
 7. Click ‘Segment’ to go into segmentation mode
 8. Click ‘Create Right Lung ROI’ then Begin to segment by clicking around desired lung.
 9. After the penultimate vertex has been made, to complete the ROI: either hover the mouse 
 by the original vertex or double click near the original vertex. To add a new vertex: Ctrl + ‘a’, hover, left click to add a new vertex (mouse arrow should become a triangle). To remove a vertex: right click the vertex then select ‘delete.’
-10. When complete, double click inside the segmentation that you have created to temporarily 
-save this selection as an ROI 
+10. When complete, double click inside the segmentation that you have created to temporarily save this selection as an ROI 
 11. Click ‘Delete Right Lung ROI’ to amend or recreate the existing ROI. If you wish to amend the ROI just created, make sure the ‘Propagate ROI from previous slice’ box is checked. If you wish to completely recreate it, un-check this box before deleting the ROI. 
 12. Repeat the above steps using the Left Lung ROI buttons (‘Create Left Lung ROI’ and ‘Delete Left Lung ROI’).
 13. When complete, navigate to the next slice and repeat. 
