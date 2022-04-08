@@ -74,7 +74,7 @@ dragging the arrows if necessary.
 ![image](https://user-images.githubusercontent.com/61734826/158439328-5fca3103-618d-4923-8cc6-c54f01f48cec.png)
 
 **Figure 4. 1/2 Dirac Delta Function**. The blue line here exemplifies a one-half Dirac Delta Function. [Adapted 
-from https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html.
+from https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html.]
 
 ![image](https://user-images.githubusercontent.com/61734826/158439439-b4c76982-f7f4-4c24-96b5-35c2e8b795f2.png)
 
@@ -97,7 +97,7 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.xlsx. This is an excel doc numerically describing the parameters chosen
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001-MPA-ROI.png. This is an image of the spatial location of the MPA on/at the chosen slice/epoch. 
 
-# 5. Segmentation (MATLAB 2020a)
+# 5. Segmentation (MATLAB R2020a)
 **There are two Segmentation GUIs, the Segmentation and Quantitation GUI and the Grey 
 Scale Segmentation GUI** 
 
