@@ -90,7 +90,7 @@ from https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html.]
 7. Keep AIF mean normalisation; do not switch to AIF peak.
 8. Click CREATE MAPS when ready.
 9. When prompted to set the threshold, type in 5.0. 
-10. Decline interpolation
+10. Decline interpolation.
 11. This protocol is identical for the Co-Registered mapping, but instead choose the .mat file 
 with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 -----
