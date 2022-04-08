@@ -100,15 +100,15 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.xlsx. This is an excel doc numerically describing the parameters chosen
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001-MPA-ROI.png. This is an image of the spatial location of the MPA on/at the chosen slice/epoch. 
 
-# 5. Segmentation and Quantitation (MATLAB R2020a)
+# 5. Segmentation and Quantitation (MATLAB R2015a and R2020a)
 **Segmentation delineates the left and right lung boundaries from the surrounding image, enabling subsequent quantitation. There are multiple GUIs that facilitate map segmentation, which delineates the left and right lungs from the surrounding image: the Segmentation and Quantitation GUI, Grey Scale Segmentation GUI, Flood-Fill Segmentation GUI and Freehand-Assisted Segmentation GUI. N.B. Each case has a single segmentation ROI folder created, meaning it will be read-in and can be therefore overwritten by each GUI**. 
 
 ![image](https://user-images.githubusercontent.com/61734826/158441574-1f89fb38-a68d-4292-9581-69434cfcc9ad.png)
 
 **Figure 6**. ROIs are placed delineating the right and left lung boundaries on each slice via manual segmentation (left), producing binary inclusion masks. Compromises were made such that the segmentation was appropriate across the time-series (left-centre, right-centre, and right).
 
-## Segmentation and Quantitation GUI
-1. Run pft_DceMriPerfusionSegmentationQuantitation.m in R2020a.  
+## Segmentation and Quantitation GUI - Create the ROI Folder
+1. Run pft_DceMriPerfusionSegmentationQuantitation.m in R2015a.  
 2. Click ‘Import Maps.’
 3. Import desired .mat file. 
 4. Click ‘Segment’ to create a folder of ROIs for the patient.
@@ -123,15 +123,12 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 5. Click ‘Select ROI Folder.’
 6. Choose the folder created in Step 4 of the ‘Segmentation and Quantitation GUI’ explanation. 
 7. Click ‘Segment’ to go into segmentation mode.
-8. Click ‘Create Right Lung ROI’ then begin to segment by clicking around desired lung.
-**9. After the penultimate vertex has been made, to complete the ROI: either hover the mouse by the original vertex or double click near the original vertex. To add a new vertex: Ctrl + ‘a’, hover, left click to add a new vertex (mouse arrow should become a triangle). To remove a vertex: right click the vertex then select ‘delete.’**
-10. When complete, double click inside the segmentation that you have created to temporarily save this selection as an ROI. 
+8. Click ‘Create Right Lung ROI’ then begin to segment by clicking around desired lung. 
+9. When complete, double click inside the segmentation that you have created to temporarily save this selection as an ROI. 
+10. To add a new vertex: Ctrl + ‘a’, hover, left click to add a new vertex. To remove a vertex: right click the vertex then select ‘delete.’
 11. Click ‘Delete Right Lung ROI’ to delete said ROI or 'Modify Right Lung ROI' to amend or recreate the existing ROI. If you wish to amend the ROI just created, ensure the ‘Propagate ROI from previous slice’ box is checked. If you wish to completely recreate it, un-check this box before deleting the ROI. 
 12. Repeat the above steps using the Left Lung ROI buttons (‘Create Left Lung ROI’ and ‘Delete Left Lung ROI’).
 13. When complete, navigate to the next slice and repeat. Close the GUI when complete. All slices created will be saved into the chosen file in step 5. 
----
-14. When all desired slices have both left and right lung ROIs, run the Segmentation and Quantitation GUI again and click ‘Quantify.’ The output parameter values are stored into an excel spreadsheet in the following location: Results>Perfusion>Segmentation>Quantitation. 
-
 
 ## Flood-Fill GUI (R2020a) 
 **The Flood-Fill GUI can be used to efficiently segment a lung without drawing individual way-points. This GUI is optimal for posterior slices in which the enhancing arteries do not require manual exclusion (i.e., 70-112)**.
@@ -167,8 +164,16 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 ### Assisted Mode 
 The methodology is identical to Freehand Mode, but few boundary clicks are recommended over dragging to create the ROI. 
 
-Quantitation (R2015a) --> Load up, Hit 'Quantify' -->OUTPUT: (results\Perfusion\Segmentation\Quantitation) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_QUANTIFICATION_001'
+## Segmentation and Quantitation GUI - Quantitate
+Once all desired slices have both left and right lung ROIs:
+1. Run pft_DceMriPerfusionSegmentationQuantitation.m in R2015a again.  
+2. Click ‘Import Maps.’
+3. Import desired .mat file. 
+4. Click ‘Segment’ to create a folder of ROIs for the patient.
+5. Click ‘Quantify.’ 
+6. The output parameter values are stored into an excel spreadsheet in the following location: Results>Perfusion>Segmentation>Quantitation. 
 
+Quantitation (R2015a) --> Load up, Hit 'Quantify' -->OUTPUT: (results\Perfusion\Segmentation\Quantitation) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_QUANTIFICATION_001'
 
 # 6. Create Overlays (MATLAB R2017b)
 
