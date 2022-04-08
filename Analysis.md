@@ -103,37 +103,34 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 # 5. Segmentation (MATLAB R2020a)
 **There are multiple GUIs that facilitate segmentation of the maps:, the Segmentation and Quantitation GUI, Grey Scale Segmentation GUI, Flood-Fill Segmentation GUI and Freehand Segmentation GUI.** 
 
-5. Segmentation [Segmentation and Quantitation] (R2020a)
---> First have to make an ROI folder for the ROIs to go into. Do this by (see veb_Explanation of GUIs - update it's now a right click to add waypoint)
-
--------------
-Segmentation and Quantitation GUI (R2020a)
 
 ![image](https://user-images.githubusercontent.com/61734826/158441574-1f89fb38-a68d-4292-9581-69434cfcc9ad.png)
 
-Figure 6.  ROIs are placed delineating the right and left lung boundaries on each slice via manual segmentation (left), producing binary inclusion masks. Compromises were made such that the segmentation was appropriate across the time-series (left-centre, right-centre, and right).
+**Figure 6**.  ROIs are placed delineating the right and left lung boundaries on each slice via manual segmentation (left), producing binary inclusion masks. Compromises were made such that the segmentation was appropriate across the time-series (left-centre, right-centre, and right).
+Segmentation and Quantitation GUI (R2020a)
 
+## Segmentation and Quantitation GUI
 1. Run pft_DceMriPerfusionSegmentationQuantitation.exe in R2020a.  
-2. Click ‘Import Maps’
-3. Import desired .mat file 
-4. Click ‘Segment’ to create a folder of ROIs for the patient
+2. Click ‘Import Maps.’
+3. Import desired .mat file. 
+4. Click ‘Segment’ to create a folder of ROIs for the patient.
+5. This GUI will be used later on to quantify the parametric maps (step 14 of Grey Scale Segmentation GUI).
 
-Grey Scale Segmentation GUI (2020a)
-1. Run pft_DceMriPerfusionSegmentGrayscale.exe 
-2. Click ‘Import/Review’
-3. Click ‘Open Cine-Stack’
+## Grey Scale Segmentation GUI (R2020a)
+1. Run pft_DceMriPerfusionSegmentGrayscale.exe in R2020a.   
+2. Click ‘Import/Review.’
+3. Click ‘Open Cine-Stack.’
 4. Import the desired .mat file. N.B. This is a selection of the original DICOMs, not a perfusion map.
-5. Click ‘Select ROI Folder’
-6. Choose the folder created in Step 4 of the ‘Segmentation and Quantitation GUI’ explanation 
-7. Click ‘Segment’ to go into segmentation mode
-8. Click ‘Create Right Lung ROI’ then Begin to segment by clicking around desired lung.
-9. After the penultimate vertex has been made, to complete the ROI: either hover the mouse 
-by the original vertex or double click near the original vertex. To add a new vertex: Ctrl + ‘a’, hover, left click to add a new vertex (mouse arrow should become a triangle). To remove a vertex: right click the vertex then select ‘delete.’
-10. When complete, double click inside the segmentation that you have created to temporarily save this selection as an ROI 
+5. Click ‘Select ROI Folder.’
+6. Choose the folder created in Step 4 of the ‘Segmentation and Quantitation GUI’ explanation. 
+7. Click ‘Segment’ to go into segmentation mode.
+8. Click ‘Create Right Lung ROI’ then begin to segment by clicking around desired lung.
+**9. After the penultimate vertex has been made, to complete the ROI: either hover the mouse by the original vertex or double click near the original vertex. To add a new vertex: Ctrl + ‘a’, hover, left click to add a new vertex (mouse arrow should become a triangle). To remove a vertex: right click the vertex then select ‘delete.’**
+10. When complete, double click inside the segmentation that you have created to temporarily save this selection as an ROI. 
 11. Click ‘Delete Right Lung ROI’ to amend or recreate the existing ROI. If you wish to amend the ROI just created, make sure the ‘Propagate ROI from previous slice’ box is checked. If you wish to completely recreate it, un-check this box before deleting the ROI. 
 12. Repeat the above steps using the Left Lung ROI buttons (‘Create Left Lung ROI’ and ‘Delete Left Lung ROI’).
 13. When complete, navigate to the next slice and repeat. 
-14. When all desired slices have both left and right lung ROIs (check that this is indeed the case by scrolling through one last time before continuing), go run the Segmentation and Quantitation GUI again and click ‘Quantify.’ The output parameter values are stored into an excel spreadsheet in the following location: Results>Perfusion>Segmentation>Quantitation. 
+14. When all desired slices have both left and right lung ROIs, run the Segmentation and Quantitation GUI again and click ‘Quantify.’ The output parameter values are stored into an excel spreadsheet in the following location: Results>Perfusion>Segmentation>Quantitation. 
 
 # 6. Create Overlays (MATLAB 2017b)
 Create Overlays (2017b) -->OUTPUT: (located within the results>perfusion>Segmentation>Movies) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_Overlay_001'. You need to manually add an either _PBV, _PBF, MTT, or _TTP to the title for each respective video created
