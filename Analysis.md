@@ -75,7 +75,7 @@ dragging the arrows if necessary.
 ![image](https://user-images.githubusercontent.com/61734826/158439328-5fca3103-618d-4923-8cc6-c54f01f48cec.png)
 
 **Figure 4. 1/2 Dirac Delta Function**. The blue line here exemplifies a one-half Dirac Delta Function. [Adapted 
-from https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html.]
+from 'https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html'.]
 
 
 ![image](https://user-images.githubusercontent.com/61734826/158439439-b4c76982-f7f4-4c24-96b5-35c2e8b795f2.png)
@@ -101,7 +101,7 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001-MPA-ROI.png. This is an image of the spatial location of the MPA on/at the chosen slice/epoch. 
 
 # 5. Segmentation and Quantitation (MATLAB R2020a)
-**Segmentation delineates the left and right lung boundaries from the surrounding image, enabling subsequent quantitation. There are multiple GUIs that facilitate map segmentation, which delineates the left and right lungs from the surrounding image: the Segmentation and Quantitation GUI, Grey Scale Segmentation GUI, Flood-Fill Segmentation GUI and Freehand Segmentation GUI. N.B. Each case has a single segmentation ROI folder created, meaning it will be read-in and can be therefore overwritten by each GUI**. 
+**Segmentation delineates the left and right lung boundaries from the surrounding image, enabling subsequent quantitation. There are multiple GUIs that facilitate map segmentation, which delineates the left and right lungs from the surrounding image: the Segmentation and Quantitation GUI, Grey Scale Segmentation GUI, Flood-Fill Segmentation GUI and Freehand-Assisted Segmentation GUI. N.B. Each case has a single segmentation ROI folder created, meaning it will be read-in and can be therefore overwritten by each GUI**. 
 
 ![image](https://user-images.githubusercontent.com/61734826/158441574-1f89fb38-a68d-4292-9581-69434cfcc9ad.png)
 
