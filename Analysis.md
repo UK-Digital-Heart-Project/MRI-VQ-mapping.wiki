@@ -139,7 +139,7 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 - If the ROI is too conservative, adjust the ceiling and floor toggles to reduce the contrast and retry.
 
 ## Freehand-Assisted GUI (R2020a) 
-**The Freehand and Assisted GUIs enable either a freehand click or an edge-detected tracing of the lung boundary.
+**The Freehand and Assisted GUIs enable either a freehand click or an edge-detected tracing of the lung boundary**.
 1. Run pft_DceMriPerfusionSegmentGrayscaleFreehand.m in R2020a. 
 2. Click ‘Import/Review.’
 3. Click ‘Open Cine-Stack.’
@@ -166,8 +166,6 @@ Once all desired slices have both left and right lung ROIs:
 5. Click ‘Quantify.’ 
 6. The output parameter values are stored into an excel spreadsheet in the following location: Results>Perfusion>Segmentation>Quantitation. 
 
-Quantitation (R2015a) --> Load up, Hit 'Quantify' -->OUTPUT: (results\Perfusion\Segmentation\Quantitation) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_QUANTIFICATION_001'
-
 # 6. Create Overlays (MATLAB R2017b)
 
 **Overlay movies are qualitative outputs, enabling the visualisation of the segmented parametric maps overlaid onto the original grey-scale images to orient the viewer.**
@@ -181,8 +179,20 @@ Quantitation (R2015a) --> Load up, Hit 'Quantify' -->OUTPUT: (results\Perfusion\
 7. Click 'Create Movie.'
 8. Manual naming of _PBV, _PBF, MTT, or _TTP at the end of each file for each respective video created is required when saving, as this is not added automatically.
 
-Create Overlays (2017b) -->OUTPUT: (located within the results>perfusion>Segmentation>Movies) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_Overlay_001'. You need to manually add an either _PBV, _PBF, MTT, or _TTP to the title for each respective video created
-
 # 7. Histograms (MATLAB R2017b)  
 
-Histograms (2017b) --> --> Histogram Montage ()
+**Histograms enable visualisation of the distribution of voxel frequency of perfusion parameters for each lung**.
+
+## Mapping Histograms
+**This step creates the histograms, saving them in a folder.**
+1. Run pft_CreateHistograms.m in R2017b.
+2. Select the desired map. 
+3. Select the desired right/left lung segmentation ROI folder. 
+4. Histograms will start emerging on the screen and will be saved to a pre-designated folder.  
+
+## Histogram Montage 
+**This step collates the histograms from a specific case, saving them in a single image.**
+1. Run pft_CreateHistogramMontage.m in R2017b.
+2. Choose the desired Histogram folder created in the 'Mapping Histograms' stage. 
+3. A .png will appear in the MATLAB 'Current Folder' section, above the program. The format will be columns of Right Lung, Left Lung and Both Lungs; with rows of MTT, PBV, PBF, and TTP.
+4. If a transposed format is preferred (columns of perfusion parameters and rows of anatomical designation), run pft_CreateHistogramMontageTransposed.m in R2017 and follow the same steps as above. 
