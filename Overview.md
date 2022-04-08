@@ -1,4 +1,4 @@
-# Welcome to the MRI-VQ-mapping wiki!
+**Welcome to the MRI-VQ-mapping wiki!**
 
 MRI-VQ-mapping can be used to produce quantitative parametric maps of lung perfusion. 
 
