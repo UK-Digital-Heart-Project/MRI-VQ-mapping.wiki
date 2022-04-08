@@ -16,8 +16,10 @@
 
 ![image](https://user-images.githubusercontent.com/61734826/157296763-6e7fac8c-81b3-4f7b-8fbb-0c242a84fe81.png)
 
-<div>
+<div style="text-align: center;">
+
 **Figure 1**. While sliding through four consecutive epochs, note how the breathing fails on the epoch of the right-most image. The previous epoch (centre right) would therefore be selected as the LUF. 
+
 </div>
 
 # 3. Co-Registration (MATLAB R2017b)
