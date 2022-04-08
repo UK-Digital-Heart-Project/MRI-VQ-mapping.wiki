@@ -42,7 +42,7 @@ GUI. The Co-Registration GUI is an operation that both excludes the frames follo
 
 # 4. Mapping (MATLAB R2015a)
 
-## Quantitaive parametric map creation is the primary output of the project. This workflow entails placing a Region Of Interest (ROI) within the Main Pulmonary Artery (MPA), choosing a pixel from which the ROI is deconvolved for the Signal-Time Course, and lastly selecting the ideal deconvolution method to carry-out the task.  
+**Quantitaive parametric map creation is the primary output of the project. This workflow entails placing a Region Of Interest (ROI) within the Main Pulmonary Artery (MPA), choosing a pixel from which the ROI is deconvolved for the Signal-Time Course, and lastly selecting the ideal deconvolution method to carry-out the task.**  
 
 ## **ROI placement**
 1. Run pft_DceMriPerfusionGui.exe in R2015a. 
