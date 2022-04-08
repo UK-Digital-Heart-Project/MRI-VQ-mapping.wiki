@@ -183,6 +183,10 @@ Once all desired slices have both left and right lung ROIs:
 
 **Histograms enable visualisation of the distribution of voxel frequency of perfusion parameters for each lung**.
 
+![Histograms-Montage-Transposed-HH030_TWIST-MM-Spline-Coregistered_HYBRID_001](https://user-images.githubusercontent.com/61734826/162473591-9ec3b6ab-db54-4852-a575-2a9797721919.png)
+
+**Figure 7**. Example of a transposed histogram montage, demonstrating voxel frequency for each perfusion parameter across the right, left, and both lungs for a specific case. 
+
 ## Mapping Histograms
 **This step creates the histograms, saving them in a folder.**
 1. Run pft_CreateHistograms.m in R2017b.
