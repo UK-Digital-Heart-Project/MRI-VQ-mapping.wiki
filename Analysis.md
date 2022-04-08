@@ -116,6 +116,7 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 5. This GUI will be used later on to quantify the parametric maps (step 14 of Grey Scale Segmentation GUI).
 
 ## Grey Scale Segmentation GUI (R2020a)
+**The Grey Scale Segmentation GUI 
 1. Run pft_DceMriPerfusionSegmentGrayscale.exe in R2020a.   
 2. Click ‘Import/Review.’
 3. Click ‘Open Cine-Stack.’
@@ -128,12 +129,29 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 10. When complete, double click inside the segmentation that you have created to temporarily save this selection as an ROI. 
 11. Click ‘Delete Right Lung ROI’ to amend or recreate the existing ROI. If you wish to amend the ROI just created, make sure the ‘Propagate ROI from previous slice’ box is checked. If you wish to completely recreate it, un-check this box before deleting the ROI. 
 12. Repeat the above steps using the Left Lung ROI buttons (‘Create Left Lung ROI’ and ‘Delete Left Lung ROI’).
-13. When complete, navigate to the next slice and repeat. 
+13. When complete, navigate to the next slice and repeat. Close the GUI when complete. All slices created will be saved into the chosen file in step 5. 
+---
 14. When all desired slices have both left and right lung ROIs, run the Segmentation and Quantitation GUI again and click ‘Quantify.’ The output parameter values are stored into an excel spreadsheet in the following location: Results>Perfusion>Segmentation>Quantitation. 
+
+
 
 Quantitation (2015a) --> Load up, Hit 'Quantify' -->OUTPUT: (results\Perfusion\Segmentation\Quantitation) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_QUANTIFICATION_001'
 
 ## Flood-Fill GUI (R2020a) 
+**The Flood-Fill GUI can be used to efficiently segment a lung without drawing individual way-points. This GUI is optimal for posterior slices in which the enhancing arteries do not require manual exclusion (i.e., 70-112)**.
+1. Run pft_DceMriPerfusionSegmentGrayscaleFloodFill.m in R2020a.
+2. Click ‘Import/Review.’
+3. Click ‘Open Cine-Stack.’
+4. Import the desired .mat file. N.B. This is a selection of the original DICOMs, not a perfusion map.
+5. Click ‘Select ROI Folder.’
+6. Choose the folder created in Step 4 of the ‘Segmentation and Quantitation GUI’ explanation. 
+7. Click ‘Segment’ to go into segmentation mode.
+8. Navigate the mouse (appears as a cross) to either the left or right lung cavity and click. A binary mask should appear, covering the lung (blue and red denoting right and left lung ROIs, respectively). 
+9. Sub-optimal ROIs can be amended in the following ways:
+- If the lung categorisation (i.e., left vs. right) is incorrect, the anatomical lung choice can be designated before clicking in the 'Selection' tab, auto-detect is simply the default setting. 
+- If the ROI created causes blooming, adjust the ceiling and floor toggles to boost the contrast and retry. 
+- If the ROI is too conservative, adjust the ceiling and floor toggles to reduce the contrast and retry.
+10. All 
 
 # 6. Create Overlays (MATLAB R2017b)
 
