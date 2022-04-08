@@ -92,16 +92,9 @@ from 'https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html'.]
 10. Decline interpolation.
 11. This protocol is identical for the Co-Registered mapping, but instead choose the .mat file 
 with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
------
---> OUTPUTS: (located within the results>perfusion>Hybrid-Mapping folder)
-   --> HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001 folder 
-	-->MTT, PBF, PBV, TTP, unfiltered-MTT, and unfiltered-PBV folders. These will be read in by histograms?
-	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.mat. This is the Matlab-based quantitative map that will be read in by future investigations
-	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.xlsx. This is an excel doc numerically describing the parameters chosen
-	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001-MPA-ROI.png. This is an image of the spatial location of the MPA on/at the chosen slice/epoch. 
 
 # 5. Segmentation and Quantitation (MATLAB R2015a and R2020a)
-**Segmentation delineates the left and right lung boundaries from the surrounding image, enabling subsequent quantitation. There are multiple GUIs that facilitate map segmentation, which delineates the left and right lungs from the surrounding image: the Segmentation and Quantitation GUI, Grey Scale Segmentation GUI, Flood-Fill Segmentation GUI and Freehand-Assisted Segmentation GUI. N.B. Each case has a single segmentation ROI folder created, meaning it will be read-in and can be therefore overwritten by each GUI**. 
+**Segmentation delineates the left and right lung boundaries from the surrounding image, enabling subsequent quantitation. There are multiple GUIs that facilitate map segmentation, which delineates the left and right lungs from the surrounding image: the Segmentation and Quantitation GUI, Grey Scale Segmentation GUI, Flood-Fill Segmentation GUI and Freehand-Assisted Segmentation GUI. There are also MacOS versions of each GUI available. N.B. Each case has a single segmentation ROI folder created, meaning it will be read-in and can be therefore overwritten by each GUI**. 
 
 ![image](https://user-images.githubusercontent.com/61734826/158441574-1f89fb38-a68d-4292-9581-69434cfcc9ad.png)
 
@@ -115,7 +108,7 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 5. This GUI will be used later on to quantify the parametric maps.
 
 ## Grey Scale Segmentation GUI (R2015a)
-**The Grey Scale Segmentation GUI 
+**The Grey Scale Segmentation GUI facilitates segmentation by creating multiple waypoints or vertices to produce a complete lung boundary**.
 1. Run pft_DceMriPerfusionSegmentGrayscale.m in R2015a.   
 2. Click ‘Import/Review.’
 3. Click ‘Open Cine-Stack.’
