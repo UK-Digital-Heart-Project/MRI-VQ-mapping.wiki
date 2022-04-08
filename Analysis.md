@@ -42,7 +42,7 @@ GUI. The Co-Registration GUI is an operation that both excludes the frames follo
 
 # 4. Mapping (MATLAB R2015a)
 
-##**Mapping: ROI placement: Perfusion-GUIDE-Project-Hybrid (2015a)**
+## **ROI placement**
 1. Run pft_DceMriPerfusionGui.exe in R2015a. 
 2. Load the desired study by clicking 'Open Cine-Stack.' Scroll to the .mat file of the desired patient. 
 3. Choose a Region Of Interest (ROI) within the Main Pulmonary Artery (MPA):
@@ -61,16 +61,15 @@ dragging the arrows if necessary.
 
 **Figure 3. Selecting the MPA ROI**. Note that the MPA is typically capable of being visualized as a circle (left and centre), however, this is not always possible (right). The ROI should be placed at the slice in which the contrast-enhanced MPA is the most circular, demonstrating horizontal symmetry.
 
-4. Choose a deconvolution pixel for the Signal-Time Course:
-- Move the cursor around the white ROI circle until the graphs of the AIF Peak and 
-Truncated AIF Peak are as identical as possible to the Signal Time-Course and Truncated/Filtered Signal Time-Course. Click Unfreeze Display if the Signal-Time Course graph does not update when the cursor moves. The AIF Peak curve should correspond to the Signal Time-Course curve and the Truncated AIF Peak curve should correspond to the Truncated/Filtered Signal Time-Course curve, respectively. 
-- Click again when this is the case. You can unfreeze and try repeatedly if necessary. 
-5. Choosing the Deconvolution Method:
-- The trick for choosing the ideal deconvolution is that each successive change should bring the Residue Function curve closer to one half of a Dirac Delta Function (See Figure 4.)  Ways of achieving this are as follows (See Figure 5):
+## **Choosing a deconvolution pixel for the Signal-Time Course**
+4. Move the cursor around the white ROI circle until the graphs of the AIF Peak and Truncated AIF Peak are as identical as possible to the Signal Time-Course and Truncated/Filtered Signal Time-Course. Click Unfreeze Display if the Signal-Time Course graph does not update when the cursor moves. The AIF Peak curve should correspond to the Signal Time-Course curve and the Truncated AIF Peak curve should correspond to the Truncated/Filtered Signal Time-Course curve, respectively. Click again when this is the case. You can unfreeze and try repeatedly if necessary. 
+
+## **Choosing the Deconvolution Method**
+5. Each successive change should bring the Residue Function curve closer to one half of a Dirac Delta Function (See Figure 4). Ways of achieving this are as follows (See Figure 5):
 - Adjust the Retain SV slider in-between groups of the red dots. 
 - Choose Regularize rather than Truncate for the SVD options.
 - Alter the Filtering slider. Ideally, do not surpass 1.0. 
-- Sometimes, the best way to achieve this is to return to Step 5 and selecting a different pixel within the MPA ROI. 
+- Failing this, return to Step 4 and select a different pixel within the MPA ROI. 
 
 ![image](https://user-images.githubusercontent.com/61734826/158439328-5fca3103-618d-4923-8cc6-c54f01f48cec.png)
 
@@ -81,14 +80,14 @@ from https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html.
 
 **Figure 5. Signal Time courses for Residue functions**. In this instance, the deconvolution via Regularization (Left) produces a delta function closer to 'ideal' than that of Truncated Singular Value Decomposition (Right) for this specific Residue Function. 
 
-6. Down-sampling is an optional step, which merges the pixels by either 2, 4, or 8 and reduces processing time (2x Down-sampling is processes 5.6x faster, on average). Ideally, do not surpass the x4 Downsampling option. N.B. any .mat or .exe file ending in _001 is indicative of Down-sampling to x1 (therefore is sometimes also referred to as Dsx1 or No Ds), while those ending in _002 are indicative of Down-sampling to x2 (also referred to as 
-Dsx2). 
-7. Map Creation: 
-- Keep AIF mean normalisation; do not switch to AIF peak
- Click CREATE MAPS when ready to produce a map.
-8. When asked to set the threshold, type in 5.0. 
-9. Decline interpolation
-10. This protocol is identical for the Co-Registered mapping, but instead choose the .mat file 
+6. Down-sampling is an optional step, which merges either 2, 4, or 8 pixels and reduces processing time (2x Down-sampling processes 5.6x faster than no down-sampling, on average). Ideally, do not surpass the x4 Down-sampling option.
+
+## **Map Creation**
+7. Keep AIF mean normalisation; do not switch to AIF peak.
+8. Click CREATE MAPS when ready.
+9. When prompted to set the threshold, type in 5.0. 
+10. Decline interpolation
+11. This protocol is identical for the Co-Registered mapping, but instead choose the .mat file 
 with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 -----
 --> OUTPUTS: (located within the results>perfusion>Hybrid-Mapping folder)
