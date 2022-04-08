@@ -5,11 +5,11 @@
 2. Select the folder (case) you wish to ‘pickle’
 3. Click ‘open.’ 'Pickling' will begin automatically and the .mat file will be written to the Results folder in results>Perfusion>Mapping
 
-# 2. Last-Usable Frame Selection (MATLAB 2015a)
+# 2. Last-Usable Frame Selection (MATLAB R2015a)
 
 **A Last-Usable Frame (LUF) - the final frame that a patient has successfully held his/her breath - must be selected for each case as a data preparation and optimization step. This step is to ensure that data acquired after the breath-hold has failed is excluded from analysis. The following describes how to determine the Last Usable Frame setting.** 
 
-1. Run pft_DceMriPerfusionGui.m within Perfusion-GUIDE-Project-Hybrid to visualize the case. 
+1. Run pft_DceMriPerfusionGui.m within Perfusion-GUIDE-Project-Hybrid to visualize the case in R2015a. 
 2. Select the desired 'HH0XX_TWIST.mat' file by clicking 'Open Cine-Stack'. Scroll to the .mat file of the desired patient. 
 3. Determining the Last Usable Frame: Go to ~Slice 96 to visualize the whole lung. Start at Epoch 1 and scroll through the epochs until the lung bases clearly and suddenly drop. That epoch is therefore the first epoch that should be excluded. Thus, the previous epoch is the “Last Usable Frame.” Note this epoch down for the co-registration step. (See Figure 1.)
 4. N.B. Other than noting down the LUF, nothing is created in this step. This stage is merely determining an LUF for subsequent file production.  
@@ -23,7 +23,7 @@
 **There are two Co-Registration GUIs, the Co-Registration GUI and the Co-Registration Review 
 GUI. The Co-Registration GUI is an operation that both excludes the frames following the LUF and co-registers the remaining frames to one another, thereby mitigating cardiac and respiratory motion artefacts. The Review GUI visualizes the operations performed by the Operational GUI.**    
 
-##**Co-registration (Operation) GUI**
+## **Co-registration (Operation) GUI**
 1. Run pft_MultiModalCoregisterOnePickleFileInteractively.m in R2017b. 
 2. Choose the desired 'HH0XX_TWIST.mat' file
 3. Click 'Open'
@@ -31,7 +31,7 @@ GUI. The Co-Registration GUI is an operation that both excludes the frames follo
 5. Once the program has completed, a .mat file entitled 'HH0XX_TWIST-MM-Spline-Coregistered' will appear in the Perfusion DICOM folder  
 
 
-##**Co-Registration Review GUI**
+## **Co-Registration Review GUI**
 1. Run pft_PerfusionCoregistrationReview.exe in R2017b. 
 2. Select the desired .mat file 
 3. Click ‘Open’
