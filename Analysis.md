@@ -7,7 +7,7 @@
 
 # 2. Last-Usable Frame Selection (MATLAB 2015a)
 
-A Last-Usable Frame (LUF) - the final frame that a patient has successfully held his/her breath - must be selected for each case as a data preparation and optimization step. This step is to ensure that data acquired after the breath-hold has failed is excluded from analysis. The following describes how to determine the Last Usable Frame setting. 
+**A Last-Usable Frame (LUF) - the final frame that a patient has successfully held his/her breath - must be selected for each case as a data preparation and optimization step. This step is to ensure that data acquired after the breath-hold has failed is excluded from analysis. The following describes how to determine the Last Usable Frame setting.** 
 
 1. Run pft_DceMriPerfusionGui.m within Perfusion-GUIDE-Project-Hybrid to visualize the case. 
 2. Select the desired 'HH0XX_TWIST.mat' file by clicking 'Open Cine-Stack'. Scroll to the .mat file of the desired patient. 
@@ -16,81 +16,79 @@ A Last-Usable Frame (LUF) - the final frame that a patient has successfully held
 
 ![image](https://user-images.githubusercontent.com/61734826/157296763-6e7fac8c-81b3-4f7b-8fbb-0c242a84fe81.png)
 
-Figure 1. While sliding through four consecutive epochs, note how the breathing fails on the epoch of the right-most image. The previous epoch (centre right) would therefore be selected as the LUF. 
+**Figure 1**. While sliding through four consecutive epochs, note how the breathing fails on the epoch of the right-most image. The previous epoch (centre right) would therefore be selected as the LUF. 
 
 # 3. Co-Registration (MATLAB R2017b)
 
-There are two Co-Registration GUIs, the Co-Registration GUI and the Co-Registration Review 
-GUI. The Co-Registration GUI is an operation that both excludes the frames following the LUF and co-registers the remaining frames to one another, thereby mitigating cardiac and respiratory motion artefacts. The Review GUI visualizes the operations performed by the Operational GUI.    
+**There are two Co-Registration GUIs, the Co-Registration GUI and the Co-Registration Review 
+GUI. The Co-Registration GUI is an operation that both excludes the frames following the LUF and co-registers the remaining frames to one another, thereby mitigating cardiac and respiratory motion artefacts. The Review GUI visualizes the operations performed by the Operational GUI.**    
 
-Co-registration (Operation) GUI
-1. Run pft_MultiModalCoregisterOnePickleFileInteractively.m. 
+##**Co-registration (Operation) GUI**
+1. Run pft_MultiModalCoregisterOnePickleFileInteractively.m in R2017b. 
 2. Choose the desired 'HH0XX_TWIST.mat' file
 3. Click 'Open'
 4. Designate the LUF determined from Stage 2.  
 5. Once the program has completed, a .mat file entitled 'HH0XX_TWIST-MM-Spline-Coregistered' will appear in the Perfusion DICOM folder  
 
 
-Co-Registration Review GUI 
-1. Run pft_PerfusionCoregistrationReview.exe  
+##**Co-Registration Review GUI**
+1. Run pft_PerfusionCoregistrationReview.exe in R2017b. 
 2. Select the desired .mat file 
 3. Click ‘Open’
 
 ![image](https://user-images.githubusercontent.com/61734826/157302629-c03c9e6a-3a9d-4505-87c8-554b14ad79c5.png)
 
-Figure 2. Overlaid original slice at two different epochs displays inter-epoch motion (left), co-registered slice at two different epochs displays reduced inter-epoch motion (centre), and original versus co-registered slice at the same epoch demonstrate the difference (right). 
+**Figure 2**. Overlaid original slice at two different epochs displays inter-epoch motion (left), co-registered slice at two different epochs displays reduced inter-epoch motion (centre), and original versus co-registered slice at the same epoch demonstrate the difference (right). 
 
-# 4. Mapping (MATLAB 2015a)
+# 4. Mapping (MATLAB R2015a)
 
-Mapping: ROI placement: Perfusion-GUIDE-Project-Hybrid (2015a)
-1. Run pft_DceMriPerfusionGui.exe
+##**Mapping: ROI placement: Perfusion-GUIDE-Project-Hybrid (2015a)**
+1. Run pft_DceMriPerfusionGui.exe in R2015a. 
 2. Load the desired study by clicking 'Open Cine-Stack.' Scroll to the .mat file of the desired patient. 
 3. Choose a Region Of Interest (ROI) within the Main Pulmonary Artery (MPA):
-3a. Navigate towards ~Epoch 2 and ~Slice 7. This should visualize the heart in full, with contrast.
-3b. Navigate forwards through the slices until a circle of contrast appears that has 
+- Navigate towards ~Epoch 2 and ~Slice 7. This should visualize the heart in full, with contrast.
+- Navigate forwards through the slices until a circle of contrast appears that has 
 split off to the right of the heart. Scroll back and forth one or two epochs to 
 confirm accuracy; the 'whiter' the circle the better. 
-3c. After locating the slice with the most 'ideal' circle (see Figure 3) -- typically between 
+- After locating the slice with the most 'ideal' circle (see Figure 3) -- typically between 
 slices 25 - 45 and epochs 4 - 6 -- click Create MPA ROI. 
-3d. Place the blue circle produced inside the white circle. Change the blue circle’s size by 
+- Place the blue circle produced inside the white circle. Change the blue circle’s size by 
 dragging the arrows if necessary. 
-3e. Double click inside the blue circle to select and save the MPA ROI. 
+- Double click inside the blue circle to select and save the MPA ROI. 
 
 
 ![image](https://user-images.githubusercontent.com/61734826/158437486-22cb1e83-c6cd-4780-802d-dfbdafa791a6.png)
 
-Figure 3. Selecting the MPA ROI. Note that the MPA is typically capable of being visualized as a circle (left and centre), however, this is not always possible (right). The ROI should be placed at the slice in which the contrast-enhanced MPA is the most circular, demonstrating horizontal symmetry.
+**Figure 3. Selecting the MPA ROI**. Note that the MPA is typically capable of being visualized as a circle (left and centre), however, this is not always possible (right). The ROI should be placed at the slice in which the contrast-enhanced MPA is the most circular, demonstrating horizontal symmetry.
 
-5. Choose a deconvolution pixel for the Signal-Time Course:
-a. Move the cursor around the white ROI circle until the graphs of the AIF Peak and 
-Truncated AIF Peak are as identical as possible to the Signal Time-Course and 
-Truncated/Filtered Signal Time-Course. Click Unfreeze Display if the Signal-Time Course graph does not update when the cursor moves. The AIF Peak curve should correspond to the Signal Time-Course curve and the Truncated AIF Peak curve should correspond to the Truncated/Filtered Signal Time-Course curve, respectively. 
-b. Click again when this is the case. You can unfreeze and try repeatedly if necessary. 
-
-6. Choosing the Deconvolution Method:
-a. The trick for choosing the ideal deconvolution is that each successive change should bring the Residue Function curve closer to one half of a Dirac Delta Function (See Figure 4.)  Ways of achieving this are as follows (See Figure 5):
-i. Adjust the Retain SV slider in-between groups of the red dots. 
-ii. Choose Regularize rather than Truncate for the SVD options.
-iii. Alter the Filtering slider. Ideally, do not surpass 1.0. 
-iv. Sometimes, the best way to achieve this is to return to Step 5 and selecting a different pixel within the MPA ROI. 
+4. Choose a deconvolution pixel for the Signal-Time Course:
+- Move the cursor around the white ROI circle until the graphs of the AIF Peak and 
+Truncated AIF Peak are as identical as possible to the Signal Time-Course and Truncated/Filtered Signal Time-Course. Click Unfreeze Display if the Signal-Time Course graph does not update when the cursor moves. The AIF Peak curve should correspond to the Signal Time-Course curve and the Truncated AIF Peak curve should correspond to the Truncated/Filtered Signal Time-Course curve, respectively. 
+- Click again when this is the case. You can unfreeze and try repeatedly if necessary. 
+5. Choosing the Deconvolution Method:
+- The trick for choosing the ideal deconvolution is that each successive change should bring the Residue Function curve closer to one half of a Dirac Delta Function (See Figure 4.)  Ways of achieving this are as follows (See Figure 5):
+- Adjust the Retain SV slider in-between groups of the red dots. 
+- Choose Regularize rather than Truncate for the SVD options.
+- Alter the Filtering slider. Ideally, do not surpass 1.0. 
+- Sometimes, the best way to achieve this is to return to Step 5 and selecting a different pixel within the MPA ROI. 
 
 ![image](https://user-images.githubusercontent.com/61734826/158439328-5fca3103-618d-4923-8cc6-c54f01f48cec.png)
 
-Figure 4. 1/2 Dirac Delta Function. The blue line here exemplifies a one-half Dirac Delta Function. [Adapted 
+**Figure 4. 1/2 Dirac Delta Function**. The blue line here exemplifies a one-half Dirac Delta Function. [Adapted 
 from https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html.
 
 ![image](https://user-images.githubusercontent.com/61734826/158439439-b4c76982-f7f4-4c24-96b5-35c2e8b795f2.png)
 
-Figure 5. Signal Time courses for Residue functions. In this instance, the deconvolution via Regularization (Left) produces a delta function closer to 'ideal' than that of Truncated Singular Value Decomposition (Right) for this specific Residue Function. 
+**Figure 5. Signal Time courses for Residue functions**. In this instance, the deconvolution via Regularization (Left) produces a delta function closer to 'ideal' than that of Truncated Singular Value Decomposition (Right) for this specific Residue Function. 
 
-7. Down-sampling is an optional step, which merges the pixels by either 2, 4, or 8 and reduces processing time (2x Down-sampling is processes 5.6x faster, on average). Ideally, do not surpass the x4 Downsampling option. N.B. any .mat or .exe file ending in _001 is indicative of Down-sampling to x1 (therefore is sometimes also referred to as Dsx1 or No Ds), while those ending in _002 are indicative of Down-sampling to x2 (also referred to as 
+6. Down-sampling is an optional step, which merges the pixels by either 2, 4, or 8 and reduces processing time (2x Down-sampling is processes 5.6x faster, on average). Ideally, do not surpass the x4 Downsampling option. N.B. any .mat or .exe file ending in _001 is indicative of Down-sampling to x1 (therefore is sometimes also referred to as Dsx1 or No Ds), while those ending in _002 are indicative of Down-sampling to x2 (also referred to as 
 Dsx2). 
-8. Map Creation: 
-a. Keep AIF mean normalisation; do not switch to AIF peak
-b. Click CREATE MAPS when ready to produce a map.
-9. When asked to set the threshold, type in 5.0. 
-10. Decline interpolation
-11. This protocol is identical for the Co-Registered mapping, but instead choose the .mat file 
+7. Map Creation: 
+- Keep AIF mean normalisation; do not switch to AIF peak
+ Click CREATE MAPS when ready to produce a map.
+8. When asked to set the threshold, type in 5.0. 
+9. Decline interpolation
+10. This protocol is identical for the Co-Registered mapping, but instead choose the .mat file 
 with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 -----
 --> OUTPUTS: (located within the results>perfusion>Hybrid-Mapping folder)
@@ -101,8 +99,8 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001-MPA-ROI.png. This is an image of the spatial location of the MPA on/at the chosen slice/epoch. 
 
 # 5. Segmentation (MATLAB 2020a)
-There are two Segmentation GUIs, the Segmentation and Quantitation GUI and the Grey 
-Scale Segmentation GUI 
+**There are two Segmentation GUIs, the Segmentation and Quantitation GUI and the Grey 
+Scale Segmentation GUI** 
 
 5. Segmentation [Segmentation and Quantitation] (2020a)
 --> First have to make an ROI folder for the ROIs to go into. Do this by (see veb_Explanation of GUIs - update it's now a right click to add waypoint)
