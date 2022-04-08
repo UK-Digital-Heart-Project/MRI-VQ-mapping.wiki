@@ -15,7 +15,7 @@
 4. N.B. Other than noting down the LUF, nothing is created in this step. This stage is merely determining an LUF for subsequent file production.  
 
 <div align="center">
- ![image](https://user-images.githubusercontent.com/61734826/157296763-6e7fac8c-81b3-4f7b-8fbb-0c242a84fe81.png)
+![image](https://user-images.githubusercontent.com/61734826/157296763-6e7fac8c-81b3-4f7b-8fbb-0c242a84fe81.png)
 </div>
 
 **Figure 1**. While sliding through four consecutive epochs, note how the breathing fails on the epoch of the right-most image. The previous epoch (centre right) would therefore be selected as the LUF. 
