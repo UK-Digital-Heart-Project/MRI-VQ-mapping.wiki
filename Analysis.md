@@ -100,7 +100,7 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001.xlsx. This is an excel doc numerically describing the parameters chosen
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001-MPA-ROI.png. This is an image of the spatial location of the MPA on/at the chosen slice/epoch. 
 
-# 5. Segmentation (MATLAB R2020a)
+# 5. Segmentation and Quantitation (MATLAB R2020a)
 **There are multiple GUIs that facilitate segmentation of the maps:, the Segmentation and Quantitation GUI, Grey Scale Segmentation GUI, Flood-Fill Segmentation GUI and Freehand Segmentation GUI.** 
 
 
@@ -132,11 +132,17 @@ Segmentation and Quantitation GUI (R2020a)
 13. When complete, navigate to the next slice and repeat. 
 14. When all desired slices have both left and right lung ROIs, run the Segmentation and Quantitation GUI again and click ‘Quantify.’ The output parameter values are stored into an excel spreadsheet in the following location: Results>Perfusion>Segmentation>Quantitation. 
 
-# 6. Create Overlays (MATLAB 2017b)
-Create Overlays (2017b) -->OUTPUT: (located within the results>perfusion>Segmentation>Movies) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_Overlay_001'. You need to manually add an either _PBV, _PBF, MTT, or _TTP to the title for each respective video created
-
-# 7. Quantitation (MATLAB 2015a)
 Quantitation (2015a) --> Load up, Hit 'Quantify' -->OUTPUT: (results\Perfusion\Segmentation\Quantitation) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_QUANTIFICATION_001'
 
-# 8. Histograms (MATLAB 2017b)  
+## Flood-Fill GUI (R2020a) 
+
+# 6. Create Overlays (MATLAB R2017b)
+
+**Overlay movies are qualitative outputs, enabling the visualisation of the segmented parametric maps overlaid onto the original grey-scale images to orient the viewer.**
+
+1. Run ___ in R2017b.
+
+Create Overlays (2017b) -->OUTPUT: (located within the results>perfusion>Segmentation>Movies) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_Overlay_001'. You need to manually add an either _PBV, _PBF, MTT, or _TTP to the title for each respective video created
+
+# 7. Histograms (MATLAB R2017b)  
 Histograms (2017b) --> --> Histogram Montage ()
