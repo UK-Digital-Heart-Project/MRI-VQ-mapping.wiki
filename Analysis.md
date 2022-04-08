@@ -42,10 +42,12 @@ GUI. The Co-Registration GUI is an operation that both excludes the frames follo
 
 # 4. Mapping (MATLAB R2015a)
 
+## Quantitaive parametric map creation is the primary output of the project. This workflow entails placing a Region Of Interest (ROI) within the Main Pulmonary Artery (MPA), choosing a pixel from which the ROI is deconvolved for the Signal-Time Course, and lastly selecting the ideal deconvolution method to carry-out the task.  
+
 ## **ROI placement**
 1. Run pft_DceMriPerfusionGui.exe in R2015a. 
 2. Load the desired study by clicking 'Open Cine-Stack.' Scroll to the .mat file of the desired patient. 
-3. Choose a Region Of Interest (ROI) within the Main Pulmonary Artery (MPA):
+3. Select the MPA ROI:
 - Navigate towards ~Epoch 2 and ~Slice 7. This should visualize the heart in full, with contrast.
 - Navigate forwards through the slices until a circle of contrast appears that has 
 split off to the right of the heart. Scroll back and forth one or two epochs to 
@@ -76,11 +78,13 @@ dragging the arrows if necessary.
 **Figure 4. 1/2 Dirac Delta Function**. The blue line here exemplifies a one-half Dirac Delta Function. [Adapted 
 from https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html.]
 
+
 ![image](https://user-images.githubusercontent.com/61734826/158439439-b4c76982-f7f4-4c24-96b5-35c2e8b795f2.png)
 
 **Figure 5. Signal Time courses for Residue functions**. In this instance, the deconvolution via Regularization (Left) produces a delta function closer to 'ideal' than that of Truncated Singular Value Decomposition (Right) for this specific Residue Function. 
 
-6. Down-sampling is an optional step, which merges either 2, 4, or 8 pixels and reduces processing time (2x Down-sampling processes 5.6x faster than no down-sampling, on average). Ideally, do not surpass the x4 Down-sampling option.
+
+6. Down-sampling is an optional step, which merges either 2, 4, or 8 pixels and reduces processing time (x2 Down-sampling processes 5.6x faster than no down-sampling, on average). Ideally, do not surpass the x4 Down-sampling option.
 
 ## **Map Creation**
 7. Keep AIF mean normalisation; do not switch to AIF peak.
