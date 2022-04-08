@@ -1,7 +1,7 @@
-# 1. Data Pickling (MATLAB 2017b) 
+# 1. Data Pickling (MATLAB R2017b) 
 **Data 'Pickling' is a process of combining various images within a folder (e.g., a DICOM folder, like HH0XX_OECTEPH_[AcquisitionDate]_AERA in the Perfusion DICOMs folder)  into a collated .mat file (e.g., 'HH0XX_TWIST.mat'), representing a single study. This process compiles and compresses the files for subsequent processing stages.**   
 
-1. Run pft_CreateDataPickles.exe.  
+1. Run pft_CreateDataPickles.exe in R2017b.  
 2. Select the folder (case) you wish to ‘pickle’
 3. Click ‘open.’ 'Pickling' will begin automatically and the .mat file will be written to the Results folder in results>Perfusion>Mapping
 
