@@ -100,7 +100,7 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 
 **Figure 6**. ROIs are placed delineating the right and left lung boundaries on each slice via manual segmentation (left), producing binary inclusion masks. Compromises were made such that the segmentation was appropriate across the time-series (left-centre, right-centre, and right).
 
-## Segmentation and Quantitation GUI - Create the ROI Folder
+## Segmentation and Quantitation GUI (R2015a) - Create the ROI Folder
 1. Run pft_DceMriPerfusionSegmentationQuantitation.m in R2015a.  
 2. Click ‘Import Maps.’
 3. Import desired .mat file. 
@@ -157,7 +157,7 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 ### Assisted Mode 
 The methodology is identical to Freehand Mode, but few boundary clicks are recommended over dragging to create the ROI. 
 
-## Segmentation and Quantitation GUI - Quantitate
+## Segmentation and Quantitation GUI (R2015a) - Quantitate
 Once all desired slices have both left and right lung ROIs:
 1. Run pft_DceMriPerfusionSegmentationQuantitation.m in R2015a again.  
 2. Click ‘Import Maps.’
