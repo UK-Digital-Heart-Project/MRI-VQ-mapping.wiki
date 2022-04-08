@@ -16,9 +16,7 @@
 
 ![image](https://user-images.githubusercontent.com/61734826/157296763-6e7fac8c-81b3-4f7b-8fbb-0c242a84fe81.png)
 
-<div style="text-align: center;">
 **Figure 1**. While sliding through four consecutive epochs, note how the breathing fails on the epoch of the right-most image. The previous epoch (centre right) would therefore be selected as the LUF. 
-</div>
 
 # 3. Co-Registration (MATLAB R2017b)
 
@@ -59,7 +57,6 @@ slices 25 - 45 and epochs 4 - 6 -- click Create MPA ROI.
 - Place the blue circle produced inside the white circle. Change the blue circle’s size by 
 dragging the arrows if necessary. 
 - Double click inside the blue circle to select and save the MPA ROI. 
-
 
 ![image](https://user-images.githubusercontent.com/61734826/158437486-22cb1e83-c6cd-4780-802d-dfbdafa791a6.png)
 
@@ -104,20 +101,19 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 	-->HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001-MPA-ROI.png. This is an image of the spatial location of the MPA on/at the chosen slice/epoch. 
 
 # 5. Segmentation (MATLAB R2020a)
-**There are two Segmentation GUIs, the Segmentation and Quantitation GUI and the Grey 
-Scale Segmentation GUI** 
+**There are multiple GUIs that facilitate segmentation of the maps:, the Segmentation and Quantitation GUI, Grey Scale Segmentation GUI, Flood-Fill Segmentation GUI and Freehand Segmentation GUI.** 
 
-5. Segmentation [Segmentation and Quantitation] (2020a)
+5. Segmentation [Segmentation and Quantitation] (R2020a)
 --> First have to make an ROI folder for the ROIs to go into. Do this by (see veb_Explanation of GUIs - update it's now a right click to add waypoint)
 
 -------------
-Segmentation and Quantitation GUI (2020a)
+Segmentation and Quantitation GUI (R2020a)
 
 ![image](https://user-images.githubusercontent.com/61734826/158441574-1f89fb38-a68d-4292-9581-69434cfcc9ad.png)
 
 Figure 6.  ROIs are placed delineating the right and left lung boundaries on each slice via manual segmentation (left), producing binary inclusion masks. Compromises were made such that the segmentation was appropriate across the time-series (left-centre, right-centre, and right).
 
-1. Run pft_DceMriPerfusionSegmentationQuantitation.exe 
+1. Run pft_DceMriPerfusionSegmentationQuantitation.exe in R2020a.  
 2. Click ‘Import Maps’
 3. Import desired .mat file 
 4. Click ‘Segment’ to create a folder of ROIs for the patient
