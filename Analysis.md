@@ -107,7 +107,6 @@ with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 ![image](https://user-images.githubusercontent.com/61734826/158441574-1f89fb38-a68d-4292-9581-69434cfcc9ad.png)
 
 **Figure 6**.  ROIs are placed delineating the right and left lung boundaries on each slice via manual segmentation (left), producing binary inclusion masks. Compromises were made such that the segmentation was appropriate across the time-series (left-centre, right-centre, and right).
-Segmentation and Quantitation GUI (R2020a)
 
 ## Segmentation and Quantitation GUI
 1. Run pft_DceMriPerfusionSegmentationQuantitation.exe in R2020a.  
