@@ -1,5 +1,5 @@
 # 1. Data Pickling (MATLAB R2017b) 
-**Data 'Pickling' is a process of combining various images within a folder (e.g., a DICOM folder, like HH0XX_OECTEPH_[AcquisitionDate]_AERA in the Perfusion DICOMs folder)  into a collated .mat file (e.g., 'HH0XX_TWIST.mat'), representing a single study. This process compiles and compresses the files for subsequent processing stages.**   
+**Data 'Pickling' is a process of combining various images within a folder (e.g., a DICOM folder)  into a collated .mat file, representing a single study. This process compiles and compresses the files for subsequent processing stages.**   
 
 1. Run pft_CreateDataPickles.m in R2017b.  
 2. Select the folder (case) you wish to ‘pickle.’
@@ -10,7 +10,7 @@
 **A Last-Usable Frame (LUF) - the final frame that a patient has successfully held his/her breath - must be selected for each case as a data preparation and optimization step. This step is to ensure that data acquired after the breath-hold has failed is excluded from analysis. The following describes how to determine the Last Usable Frame setting.** 
 
 1. Run pft_DceMriPerfusionGui.m within Perfusion-GUIDE-Project-Hybrid to visualize the case in R2015a. 
-2. Select the desired 'HH0XX_TWIST.mat' file by clicking 'Open Cine-Stack'. Scroll to the .mat file of the desired patient. 
+2. Select the desired .mat file by clicking 'Open Cine-Stack'. Scroll to the .mat file of the desired patient. 
 3. Determining the Last Usable Frame: Go to ~Slice 96 to visualize the whole lung. Start at Epoch 1 and scroll through the epochs until the lung bases clearly and suddenly drop. That epoch is therefore the first epoch that should be excluded. Thus, the previous epoch is the “Last Usable Frame.” Note this epoch down for the co-registration step. (See Figure 1.)
 4. N.B. Other than noting down the LUF, nothing is created in this step. This stage is merely determining an LUF for subsequent file production.  
 
@@ -90,8 +90,6 @@ from 'https://oer.physics.manchester.ac.uk/AM/Notes/jsmath/Notesse5.html'.]
 8. Click CREATE MAPS when ready.
 9. When prompted to set the threshold, type in 5.0. 
 10. Decline interpolation.
-11. This protocol is identical for the Co-Registered mapping, but instead choose the .mat file 
-with HH00XX_TWIST_MM_Spline_Coregistered_MAPPING_001 in the name.
 
 # 5. Segmentation and Quantitation (MATLAB R2015a and R2020a)
 **Segmentation delineates the left and right lung boundaries from the surrounding image, enabling subsequent quantitation. There are multiple GUIs that facilitate map segmentation, which delineates the left and right lungs from the surrounding image: the Segmentation and Quantitation GUI, Grey Scale Segmentation GUI, Flood-Fill Segmentation GUI and Freehand-Assisted Segmentation GUI. There are also MacOS versions of each GUI available. N.B. Each case has a single segmentation ROI folder created, meaning it will be read-in and can be therefore overwritten by each GUI**. 
