@@ -11,6 +11,7 @@ The workflow entails the following components, each with its own interactive sec
 6. Create Overlays (MATLAB R2017b)
 7. Histograms (MATLAB R2017b)  
 
-![](https://github.com/UK-Digital-Heart-Project/MRI-VQ-mapping/blob/master/wiki_images/GUI.png)
+![Screenshot 2022-04-08 162328](https://user-images.githubusercontent.com/61734826/162473388-8803fa93-bf44-4c14-bb19-4bc0a1b54e74.png)
+
 
 
