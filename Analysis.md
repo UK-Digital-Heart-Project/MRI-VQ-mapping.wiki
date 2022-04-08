@@ -179,9 +179,17 @@ Quantitation (R2015a) --> Load up, Hit 'Quantify' -->OUTPUT: (results\Perfusion\
 
 **Overlay movies are qualitative outputs, enabling the visualisation of the segmented parametric maps overlaid onto the original grey-scale images to orient the viewer.**
 
-1. Run ___ in R2017b.
+1. Run pft_CreatePerfusionOverlays.m in R2017b.
+2. Click 'Import Data.'
+3. The first selection prompt will be for the .mat file of the desired perfusion map created.
+4. The next selection is the orignal greyscale .mat of the same case.   
+5. The right/left lung ROI folder will be read-in automatically. 
+6. Choose the desired perfusion parameter (PBV, PBF, MTT, TPP) for the overlap to display. 
+7. Click 'Create Movie.'
+8. Manual naming of _PBV, _PBF, MTT, or _TTP at the end of each file for each respective video created is required when saving, as this is not added automatically.
 
 Create Overlays (2017b) -->OUTPUT: (located within the results>perfusion>Segmentation>Movies) 'HH0XX_TWIST-MM-Spline-Coregistered_HYBRID_001_Overlay_001'. You need to manually add an either _PBV, _PBF, MTT, or _TTP to the title for each respective video created
 
 # 7. Histograms (MATLAB R2017b)  
+
 Histograms (2017b) --> --> Histogram Montage ()
